@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tooling / local state
+.claude/
+.vercel/
+
+# Dependencies
+node_modules/
